@@ -2,6 +2,16 @@
 
 A Java client/server application for reserving seats on trains and airplanes. A multithreaded TCP server owns the booking state; a Swing GUI connects to it over sockets.
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/43287239-5e55-4afa-89c2-eadf6d4be0e9
+
+
+
+
+
 ## How it works
 
 - `server.ServerMain` opens a `ServerSocket` on port 5000 and submits each accepted connection to a fixed 10-thread `ExecutorService`. Each socket is handled by a `server.ClientHandler` running on a pool thread.
